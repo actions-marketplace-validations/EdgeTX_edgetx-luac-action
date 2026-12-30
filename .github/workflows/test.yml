@@ -12,10 +12,10 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - name: Check out the repo
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           # the ubuntu-26.04 test job would otherwise get the same cache key,
           # and whichever saves second warns "Unable to reserve cache"
@@ -42,10 +42,10 @@ jobs:
         shell: bash
     steps:
       - name: Check out the repo
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.2
 
       # use the runner's own python, as the action does, so the Windows job
       # tests the 3.12 minimum
